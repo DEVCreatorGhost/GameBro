@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameBro Menu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="title-bar">
+      <h1>gamebro</h1>
+    </header>
+
+    <main class="carousel-container" aria-label="Upcoming games carousel">
+      <button class="nav-button prev" id="prevBtn" aria-label="Scroll left">◀</button>
+      <div class="carousel" id="carousel">
+        <div class="card game-card">
+          <div class="game-chip">Option 1</div>
+          <div class="game-art">🐦</div>
+          <h2>Flappy Bird</h2>
+          <p>Tap to flap through the pipes in classic retro fashion.</p>
+        </div>
+
+        <div class="card empty-card">
+          <span>coming soon</span>
+        </div>
+        <div class="card empty-card">
+          <span>coming soon</span>
+        </div>
+        <div class="card empty-card">
+          <span>coming soon</span>
+        </div>
+        <div class="card empty-card">
+          <span>coming soon</span>
+        </div>
+      </div>
+      <button class="nav-button next" id="nextBtn" aria-label="Scroll right">▶</button>
+    </main>
+
+    <div class="hint">Use the arrows or scroll sideways to browse the game tiles.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
